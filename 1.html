@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+</head>
+
+<body>
+
+    <!-- HOME PAGE -->
+    <div id="home" class="bgtot text-center">
+        <div class="container">
+            <h1 class="white">Hey, I am <span class="blue">Jenny</span></h1>
+            <p class="grey">I am a Frontend Developer & Mentor.</p>
+            <img class="img" src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/portfolio-banner-img.png" />
+            <button class="btn btn-primary mt-3" onclick="document.getElementById('home').style.display='none'; document.getElementById('about').style.display='block'">About Me</button>
+        </div>
+    </div>
+
+    <!-- ABOUT ME PAGE -->
+    <div id="about" class="frontpage" style="display:none;">
+        <div class="container">
+            <h4 class="topiccolor">Facts</h4>
+            <h1 class="white">About Me</h1>
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="graytxt">
+                        My name is Jenny Wilson, and I am currently looking for a job in Frontend Development.
+                        I have 3 years of experience as a Frontend Developer. I am self-motivated, a team player, and love teaching and mentoring.
+                    </p>
+                </div>
+                <div class="col-md-6">
+                    <img class="imgalt" src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/portfolio-about-me-img.png" />
+                </div>
+            </div>
+            <div class="mt-3">
+                <button class="btn btn-primary btn-space" onclick="document.getElementById('about').style.display='none'; document.getElementById('skills').style.display='block'">Skills</button>
+                <button class="btn btn-primary" onclick="document.getElementById('about').style.display='none'; document.getElementById('projects').style.display='block'">Projects</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SKILLS PAGE -->
+    <div id="skills" class="frontpage" style="display:none;">
+        <div class="container">
+            <h4 class="topiccolor">Skills:</h4>
+            <div class="row mt-4">
+                <div class="col-6 col-md-3 skills-elements">
+                    <img class="skills-img" src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/portfolio-skills-html-img.png" />
+                    <h5 class="white">HTML</h5>
+                </div>
+                <div class="col-6 col-md-3 skills-elements">
+                    <img class="skills-img" src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/portfolio-skills-css-img.png" />
+                    <h5 class="white">CSS</h5>
+                </div>
+                <div class="col-6 col-md-3 skills-elements">
+                    <img class="skills-img" src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/portfolio-skills-bootstrap-img.png" />
+                    <h5 class="white">Bootstrap</h5>
+                </div>
+                <div class="col-6 col-md-3 skills-elements">
+                    <img class="skills-img" src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/portfolio-skills-js-img.png" />
+                    <h5 class="white">JS</h5>
+                </div>
+            </div>
+            <button class="btn btn-primary mt-3" onclick="document.getElementById('skills').style.display='none'; document.getElementById('about').style.display='block'">Back to About Me</button>
+        </div>
+    </div>
+
+    <!-- PROJECTS PAGE -->
+    <div id="projects" class="body-color" style="display:none; padding:50px 0;">
+        <div class="container">
+            <p class="yellowish">Portfolio</p>
+            <h2 class="white">Projects I have done</h2>
+            <div class="row mt-4">
+
+                <!-- Project 1 -->
+                <div class="col-12 col-md-6 mb-4">
+                    <div class="card1 p-3">
+                        <img class="img-fluid mb-3" src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/portfolio-project-1-img.png">
+                        <p class="grey">Web design</p>
+                        <h4 class="white">Royal Grand Hotel</h4>
+                        <p class="grey ff">Simple Static Website layout.</p>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="col-12 col-md-6 mb-4">
+                    <div class="card1 p-3">
+                        <img class="img-fluid mb-3" src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/portfolio-project-2-img.png">
+                        <p class="grey">Web design</p>
+                        <h4 class="white">Royal Grand Hotel</h4>
+                        <p class="grey ff">Simple Static Website layout.</p>
+                    </div>
+                </div>
+
+            </div>
+            <button class="btn btn-primary mt-3" onclick="document.getElementById('projects').style.display='none'; document.getElementById('about').style.display='block'">Back to About Me</button>
+        </div>
+    </div>
+
+</body>
+
+</html>
