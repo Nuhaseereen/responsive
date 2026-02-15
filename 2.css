@@ -1,0 +1,52 @@
+
+          /* GENERAL */
+.white { color: #ffffff; }
+.grey { color: #9aa5b1; font-size: 25px; }
+.blue { color: #4b6cc1; }
+
+/* HOME PAGE */
+.bgtot {
+    background-color: #191a1d;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ABOUT ME PAGE */
+.frontpage {
+    padding: 30px;
+    background-color: #323f4b;
+    width: 100%;
+}
+.topiccolor { color: #cced00; }
+.graytxt { color: #9aa5b1; }
+
+/* SKILLS */
+.skills-elements {
+    background-color: #323f4b;
+    border-radius: 10px;
+    text-align: center;
+    margin: 10px 0;
+    padding-bottom: 10px;
+}
+.skills-img {
+    width: 50px;
+    height: 50px;
+    margin-top: 10px;
+}
+
+/* PROJECTS */
+.body-color {
+    background-color: #3e4c59;
+}
+.card1 {
+    border-radius: 10px;
+    background-color: #323f4b;
+    margin: 10px 0;
+    padding: 10px;
+}
+.yellowish { color: #cced00; font-size: 20px; font-weight: bold; }
+
+/* BUTTON */
+.btn-space { margin-right: 10px; }
